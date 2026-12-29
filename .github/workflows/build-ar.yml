@@ -4,6 +4,7 @@ name: Build APK (Arabic + custom provider)
 on:
   push:
     branches: [ main, ar ]
+    tags: [ 'v*' ]
   workflow_dispatch:
 
 permissions:
